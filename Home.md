@@ -7,7 +7,8 @@ DogR provides functionality for sending logs to Datadog and quering them from Da
 For interacting with the Datadog-API a APPlication- and API-Key is necessary. They can easily be created under
 Integrations - APIs.
 
-![Datadog API- and Application Keys.](vignettes/datadog_keys.png){width=100%}
+[[https://github.com/holzben/dogR/blob/def/vignettes/datadog_keys.png|alt=datadog_keys]]
+
 
 
 ## Steup-R
